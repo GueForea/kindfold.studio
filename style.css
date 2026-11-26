@@ -33,3 +33,4 @@ a { color: var(--link); }
 .back { margin-bottom: 24px; }
 .back a { color: var(--muted); }
 .summary { background: var(--box); border-radius: 12px; padding: 16px; margin: 24px 0; }
+hr { border: 0; border-top: 1px solid var(--box); margin: 48px 0; }
